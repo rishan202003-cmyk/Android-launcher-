@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">Hello World</string>
+    <string name="cd_dawn_banner">Minimalist sunrise horizon over calm geometric ocean waves</string>
+    <string name="cd_env_wallpaper">Abstract Android 15 and 16 style glass ribbon wallpaper</string>
+    <string name="cd_greeting_icon">Greeting sparkle icon</string>
+    <string name="cd_wave_icon">Wave hello icon</string>
+    <string name="cd_personalize_button">Personalize greeting name</string>
+    <string name="cd_reset_name">Reset name to default</string>
+    <string name="cd_clear_name">Clear name</string>
+    <string name="cd_theme_toggle">Toggle dark or light appearance</string>
+    <string name="cd_refresh_apps">Refresh installed apps</string>
+    <string name="cd_refresh_system">Refresh system diagnostics</string>
+    <string name="cd_browser_back">Navigate back</string>
+    <string name="cd_browser_forward">Navigate forward</string>
+    <string name="cd_browser_reload">Reload page</string>
+    <string name="cd_browser_home">Browser start page</string>
+    <string name="cd_secure_connection">Secure HTTPS connection</string>
+    <string name="cd_clear_search">Clear search</string>
+
+    <string name="default_recipient_world">World</string>
+    <string name="eyebrow_greeting">FIRST GREETING</string>
+    <string name="language_section_title">Say hello in another language</string>
+    <string name="pronunciation_label">Pronounced “%1$s”</string>
+    <string name="action_say_hello">Say Hello</string>
+    <string name="action_personalize">Personalize</string>
+    <string name="wave_counter_zero">Ready for your first hello</string>
+    <string name="wave_counter_single">Greeted 1 time today</string>
+    <string name="wave_counter_plural">Greeted %1$d times today</string>
+    <string name="personalize_dialog_title">Who are we greeting?</string>
+    <string name="personalize_input_label">Name</string>
+    <string name="personalize_input_placeholder">World</string>
+    <string name="personalize_save">Update greeting</string>
+    <string name="personalize_cancel">Cancel</string>
+    <string name="personalize_reset">Use default</string>
+    <string name="greeting_subtitle_default">A warm welcome to Android, crafted simply and clearly.</string>
+    <string name="greeting_subtitle_named">So glad you stopped by, %1$s.</string>
+    <string name="greeting_badge_language">%1$s · %2$s</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_system">System</string>
+
+    <!-- Home Tab -->
+    <string name="env_subtitle">Android Environment · Target SDK 37</string>
+    <string name="home_search_hint">Search web or enter URL…</string>
+    <string name="home_workspace_title">Environment Tools</string>
+    <string name="home_device_apps_title">Installed on Device</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_tool_browser">Web Browser</string>
+    <string name="home_tool_browser_sub">Browse HTTPS</string>
+    <string name="home_tool_apps">App Drawer</string>
+    <string name="home_tool_apps_sub">%1$d apps</string>
+    <string name="home_tool_hello">Hello World</string>
+    <string name="home_tool_hello_sub">Greetings</string>
+    <string name="home_tool_system">System Info</string>
+    <string name="home_tool_system_sub">API %1$d</string>
+    <string name="home_runtime_chip">Android %1$s · API %2$d</string>
+    <string name="home_battery_charging">%1$d%% ⚡</string>
+    <string name="home_battery_level">%1$d%%</string>
+    <string name="home_quick_settings">Quick Controls</string>
+    <string name="quick_dark_mode">Dark UI</string>
+    <string name="quick_light_mode">Light UI</string>
+    <string name="quick_refresh">Refresh</string>
+    <string name="quick_open_web">Open Web</string>
+    <string name="no_device_apps_hint">No external launchable apps found on this device.</string>
+
+    <!-- Apps Tab -->
+    <string name="apps_title">App Drawer</string>
+    <string name="apps_subtitle">Built-in tools and real apps installed on this device</string>
+    <string name="apps_search_hint">Search installed apps…</string>
+    <string name="apps_builtin_section">Built-in Workspace</string>
+    <string name="apps_device_section">Device Apps (%1$d)</string>
+    <string name="apps_loading">Scanning launchable apps…</string>
+    <string name="apps_empty_search">No apps match “%1$s”.</string>
+    <string name="apps_launch_failed">Unable to open %1$s on this device.</string>
+
+    <!-- Browser Tab -->
+    <string name="browser_url_hint">Search or type HTTPS address</string>
+    <string name="browser_start_title">Built-in Web Browser</string>
+    <string name="browser_start_subtitle">Browse real websites directly inside your Android environment over secure HTTPS.</string>
+    <string name="browser_bookmarks_title">Quick Bookmarks</string>
+    <string name="browser_offline_note">You appear to be offline. Connect to Wi-Fi or mobile data to load web pages.</string>
+    <string name="browser_error_title">Page could not be loaded</string>
+    <string name="browser_retry">Try again</string>
+    <string name="browser_blocked_scheme">Blocked unsafe link scheme. Only HTTPS/HTTP pages are allowed.</string>
+
+    <!-- System Tab -->
+    <string name="system_title">System &amp; Runtime</string>
+    <string name="system_subtitle">Live device diagnostics and virtualization boundaries</string>
+    <string name="system_device_card_title">Active Host Runtime</string>
+    <string name="system_label_os">Android Version</string>
+    <string name="system_label_api">API Level</string>
+    <string name="system_label_target">App Target SDK</string>
+    <string name="system_label_device">Device Model</string>
+    <string name="system_label_abi">CPU Architecture</string>
+    <string name="system_label_memory">Memory (Free / Total)</string>
+    <string name="system_label_battery">Battery</string>
+    <string name="system_label_network">Network</string>
+    <string name="system_memory_format">%1$d MB / %2$d MB</string>
+    <string name="system_boundary_title">Virtual OS &amp; APK Boundary</string>
+    <string name="system_boundary_intro">This app is a genuine native Android launcher shell and web browser running directly on your device OS.</string>
+    <string name="system_real_section">Real on this device</string>
+    <string name="system_real_point_1">Targets Android 15/16+ (SDK 37) with edge-to-edge Material 3 UI.</string>
+    <string name="system_real_point_2">Live built-in HTTPS WebView browser with history and bookmarks.</string>
+    <string name="system_real_point_3">Reads and launches real installed apps using scoped manifest queries.</string>
+    <string name="system_real_point_4">Reads real battery, memory, network, and Android version telemetry.</string>
+    <string name="system_limit_section">Requires a remote backend / VM</string>
+    <string name="system_limit_point_1">Full nested Android 15 or 16 OS virtualization cannot boot inside a standalone app.</string>
+    <string name="system_limit_point_2">Installing isolated APKs inside this app requires a cloud Android VM stream (e.g. WebRTC/Cuttlefish) or hardware hypervisor.</string>
+    <string name="system_appearance_title">Appearance</string>
+    <string name="system_appearance_desc">Switch between Midnight Glass dark mode and Daylight editorial light mode.</string>
+    <string name="system_close_dialog">Close</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Hello World",
+  "description": "A clean, interactive Hello World greeting app with multilingual greetings and custom names.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
