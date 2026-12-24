@@ -21,7 +21,9 @@ jobs:
         cache: gradle
 
     - name: Install Android platform 37
-      run: yes | sdkmanager --install "platforms;android-37"
+      run: |
+        SDKMANAGER=$(find "${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools" -name sdkmanager | head -n1)
+        yes | "$SDKMANAGER" --install "platforms;android-37"
 
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
